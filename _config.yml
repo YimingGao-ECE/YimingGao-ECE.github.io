@@ -23,14 +23,14 @@ repository               : "YimingGao-ECE/YimingGao-ECE.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  avatar           : "Yiming_PIC.png"
+  name             : "Yiming Gao"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
+  bio              : "Personal website is still in progress"
+  location         : #"Earth"
   employer         : "Red Brick University"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "gaoyiming_ece@outlook.com" 
 
   # Academic websites
   academia         : # URL
