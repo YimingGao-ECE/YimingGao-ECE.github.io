@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "air" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Yiming Gao 高一鸣"
+title                    : "Yiming Gao (高一鸣)"
 title_separator          : "-"
 name                     : &name "Yiming Gao"
 description              : &description "Yiming Gao's Academic Homepage"   # Update this with a general description of your site, this is the default if not overridden by a page
