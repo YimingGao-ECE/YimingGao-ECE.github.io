@@ -9,8 +9,7 @@ redirect_from:
 
 I am an Associate Professor at the School of Integrated Circuits, Nanjing University of Posts and Telecommunications (NUPT). I received my Ph.D. in Electrical and Computer Engineering from the University of Florida (UF), where I was a member of the NSF SHREC Center advised by Prof. Herman Lam.
 
-I am always open to research collaborations. Please feel free to reach out if you are interested in working together.
-
+I am always open to collaborations with both academic and industry partners. Please feel free to reach out if you are interested in working together.
 
 <!--
 This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
