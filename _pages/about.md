@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Welcome to Yiming Gao’s Homepage"
+title: "About me"
 author_profile: true
 redirect_from: 
   - /about/
