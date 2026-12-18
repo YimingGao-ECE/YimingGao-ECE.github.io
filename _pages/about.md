@@ -67,10 +67,11 @@ const photos = [
   "/images/gallery/TI12.jpg",
   "/images/gallery/Disney2.jpg",
   "/images/gallery/YellowStone2.jpg",
+  "/images/gallery/Yellowstone3.jpg",
   "/images/gallery/MICRO2024.jpg",
   "/images/gallery/Horseshoe.jpg",
-  "/images/gallery/spring.jpg"
-  
+  "/images/gallery/spring.jpg",
+  "/images/gallery/Vegas.jpg"
 ];
 
 let currentPhoto = 0;
