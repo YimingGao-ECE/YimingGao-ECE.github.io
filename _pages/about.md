@@ -64,7 +64,11 @@ I am always open to collaborations with both academic and industry partners. Ple
 const photos = [
   "/images/gallery/Disney.jpg",
   "/images/gallery/NY.jpg",
-  "/images/gallery/TI12.jpg"
+  "/images/gallery/TI12.jpg",
+  "/images/gallery/Disney2.jpg",
+  "/images/gallery/YellowStone2.jpg",
+  "/images/gallery/MICRO2024.jpg",
+  "/images/gallery/YellowStone.jpg"  
 ];
 
 let currentPhoto = 0;
