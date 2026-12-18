@@ -62,9 +62,9 @@ I am always open to collaborations with both academic and industry partners. Ple
 
 <script>
 const photos = [
-  "/images/gallery/photo1.jpg",
-  "/images/gallery/photo2.jpg",
-  "/images/gallery/photo3.jpg"
+  "/images/gallery/Disney.jpg",
+  "/images/gallery/NY.jpg",
+  "/images/gallery/TI12.jpg"
 ];
 
 let currentPhoto = 0;
