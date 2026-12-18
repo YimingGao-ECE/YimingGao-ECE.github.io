@@ -68,7 +68,9 @@ const photos = [
   "/images/gallery/Disney2.jpg",
   "/images/gallery/YellowStone2.jpg",
   "/images/gallery/MICRO2024.jpg",
-  "/images/gallery/YellowStone.jpg"  
+  "/images/gallery/Horseshoe.jpg",
+  "/images/gallery/spring.jpg"
+  
 ];
 
 let currentPhoto = 0;
