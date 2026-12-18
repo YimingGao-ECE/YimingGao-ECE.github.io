@@ -11,6 +11,78 @@ I am an Associate Professor at the School of Integrated Circuits, Nanjing Univer
 
 I am always open to collaborations with both academic and industry partners. Please feel free to reach out if you are interested in working together.
 
+<style>
+.photo-carousel {
+  position: relative;
+  width: 360px;
+  max-width: 100%;
+  margin: 20px 0 20px auto;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.photo-carousel img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-carousel button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.carousel-prev {
+  left: 0;
+}
+
+.carousel-next {
+  right: 0;
+}
+</style>
+
+<div class="photo-carousel">
+  <img id="carousel-photo"
+       src="/images/gallery/photo1.jpg">
+
+  <button class="carousel-prev"
+          onclick="changePhoto(-1)">&#10094;</button>
+
+  <button class="carousel-next"
+          onclick="changePhoto(1)">&#10095;</button>
+</div>
+
+<script>
+const photos = [
+  "/images/gallery/photo1.jpg",
+  "/images/gallery/photo2.jpg",
+  "/images/gallery/photo3.jpg"
+];
+
+let currentPhoto = 0;
+
+function changePhoto(direction) {
+  currentPhoto =
+    (currentPhoto + direction + photos.length)
+    % photos.length;
+
+  document.getElementById("carousel-photo").src =
+    photos[currentPhoto];
+}
+
+setInterval(function() {
+  changePhoto(1);
+}, 4000);
+</script>
+
 <!--
 This is the front page of a website that is powered by the [Academic Pages template](https://github.com/academicpages/academicpages.github.io) and hosted on GitHub pages. [GitHub pages](https://pages.github.com) is a free service in which websites are built and hosted from code and data stored in a GitHub repository, automatically updating when a new commit is made to the repository. This template was forked from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/) created by Michael Rose, and then extended to support the kinds of content that academics have: publications, talks, teaching, a portfolio, blog posts, and a dynamically-generated CV. Incidentally, these same features make it a great template for anyone that needs to show off a professional template!
 
