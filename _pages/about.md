@@ -14,7 +14,7 @@ I am always open to collaborations with both academic and industry partners. Ple
 <style>
 .photo-carousel {
   position: relative;
-  width: 380px;
+  width: 360px;
   max-width: 100%;
   margin: 20px 0 20px auto;
   overflow: hidden;
