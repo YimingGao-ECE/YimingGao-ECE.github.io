@@ -71,7 +71,8 @@ const photos = [
   "/images/gallery/MICRO2024.jpg",
   "/images/gallery/Horseshoe.jpg",
   "/images/gallery/spring.jpg",
-  "/images/gallery/Vegas.jpg"
+  "/images/gallery/Vegas.jpg",
+  "/images/gallery/DOTAmmr.jpg"  
 ];
 
 let currentPhoto = 0;
